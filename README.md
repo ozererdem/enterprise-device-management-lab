@@ -57,4 +57,4 @@ Enterprise IT Infrastructure & Endpoint Administration.
 
 ---
 
-**Don't just read about technology. Build it. Break it. Fix it. Verify it.**
+*Don't just read about technology. Build it. Break it. Fix it. Back it up. Automate it. Verify it.
